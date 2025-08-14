@@ -1,0 +1,1 @@
+AQI widget with svelte
